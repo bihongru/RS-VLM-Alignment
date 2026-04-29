@@ -1,6 +1,6 @@
 import pandas as pd
 from torch.utils.data import Dataset
-from preprocess import load_image, load_caption, CaptionTokenize
+from data.preprocess import load_image, load_caption, CaptionTokenize
 
 
 class RSICDDataset(Dataset):
